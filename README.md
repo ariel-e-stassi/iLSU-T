@@ -49,7 +49,7 @@ Available data in the website:
 * [GASLT](https://github.com/YinAoXiong/GASLT)
 
 ## Acknowledgements
-iLSU-T was partially supported by a CAP--UdelaR scholarship, Uruguay. Some of the experiments were carried out using ClusterUY. We acknowledge DiNaTel Uruguay for providing us with the raw data, the NICA--UdelaR team for fruitful interdisciplinary discussions, and G. Gómez and F. Lecumberry for their website assistance.
+iLSU-T was partially supported by a CAP--UdelaR scholarship, Uruguay. Some of the experiments were carried out using ClusterUY. We acknowledge DiNaTel Uruguay for providing us with the raw data, the NICA--UdelaR team for fruitful interdisciplinary discussions, and G. Gómez and F. Lecumberry for their website assistance. We also acknowledge Yissel Silva and Micaela González from TUILSU (Universidad de la República, Uruguay) for their collaboration on the manual labeling of the aligned episodes as part of a project for the Núcleo Interdisciplinario de Multimodalidad (NIM) at the Universidad de la República.
 
 If you use this code and/or data for your work, please do not forget to cite us: 
 
