@@ -41,7 +41,7 @@ Please visit [this website](https://iie.fing.edu.uy/proyectos/lsu-ds/en/ilsu-t/)
 Available data in the website: 
 * iLSU-T episodes,
 * [WhisperX](https://github.com/m-bain/whisperX) transcriptions, and
-* 20 hours of manual aligned WhisperX transcriptions (work in progress...)
+* 20 hours of manual aligned WhisperX transcriptions
 
 ## 4. Tested methods on iLSU-T
 * [SLT](https://github.com/neccam/slt) 
